@@ -161,7 +161,8 @@ The project includes a professional desktop application developed using Tkinter.
 ## Clone Repository
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/innovativetechai3/InsurancePredictionSystemFH.git
+cd InsurancePredictionSystemFH
 ```
 
 ### Install Required Libraries
@@ -173,7 +174,7 @@ pip install numpy pandas matplotlib seaborn scikit-learn scipy pillow
 ### Train the Model
 
 ```bash
-python LRLogTranfFH.py
+python InsurancePSFH.py
 ```
 
 ### Run the GUI
